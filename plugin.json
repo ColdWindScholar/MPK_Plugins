@@ -117,6 +117,20 @@
         ]
     },
     {
+        "name": "LK 去警告",
+        "desc": "去除 MTK lk.img / lk2.img 的 Orange State / Red State 开机警告与 5 秒启动延时，支持扫描、打补丁、校验和一键还原",
+        "author": "LJY-33684, Tab3",
+        "version": "1.0.4",
+        "size": 102089,
+        "id": "lk.warning.patch",
+        "depend": [],
+        "system": "all",
+        "arch": "all",
+        "files": [
+            "LK去警告-v1.0.4.mpk"
+        ]
+    },
+    {
         "name": "LZ4解包",
         "desc": "lz4解包",
         "author": "M.K.C",
